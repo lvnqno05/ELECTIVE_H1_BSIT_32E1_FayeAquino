@@ -1,0 +1,6 @@
+@ELECTIVE_H1_BSIT_32E1_FayeAquino_HostAddress = http://localhost:5293
+
+GET {{ELECTIVE_H1_BSIT_32E1_FayeAquino_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
